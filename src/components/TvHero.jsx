@@ -31,7 +31,7 @@ export default function TvHero() {
             </p>
 
             <h1 className="tvhero__title">PICHULONCO</h1>
-            <p className="tvhero__plate">Tributo no autorizado · GrupoLocal · 2008</p>
+            <p className="tvhero__plate">Tributo no autorizado · GrupoLocal · 2001</p>
           </div>
 
           <div className="crt-frame__panel" aria-hidden="true">

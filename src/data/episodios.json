@@ -1,45 +1,59 @@
 {
   "historia": [
-    "<strong>Pichulonco Tulahuena</strong> es el huaso más famoso del internet chileno antiguo: un personaje de parodia creado por <strong>GrupoLocal</strong> alrededor de 2008, que se burlaba con cariño del programa <strong>«Hola Andrea»</strong> de Mega, ese clásico de las consultas telefónicas de la tarde.",
-    "Distribuido por pichulonco.cl y YouTube en plena era del internet por módem, Pichulonco se convirtió en material obligado de cadena de correos, foros y pendrives compartidos. Su humor campesino, absurdo y sin filtro lo transformó en patrimonio del chiste chileno en línea.",
-    "Aunque el proyecto original quedó congelado en el tiempo, sus capítulos sobreviven resubidos por fans y siguen sacando carcajadas a más de una generación que creció escuchándolo."
+    "<strong>Pichulonco Tulahuena</strong> nació alrededor de 2001, en plena era pre-YouTube, como serie de animación Flash del colectivo <strong>GrupoLocal</strong>. El personaje tomaba al <strong>indio pícaro</strong> —el célebre souvenir chileno de madera— y lo convertía en un antihéroe animado cuyo evidente atributo era a la vez su desgracia y su superpoder: con él atajó un penal de Ronaldo reemplazando al arquero Nelson Tapia, y hasta fue enviado especial de Chile a buscar a Bin Laden, con cameos de Bush y del presidente Lagos.",
+    "En abril de 2002 El Mostrador le dedicó un artículo completo donde lo llamaban <strong>«el nuevo Condorito»</strong>. Su época dorada fue 2001–2004, cuando ver un capítulo de 5 minutos significaba 40 minutos de descarga con módem: los Flash circulaban por pichulonco.cl, correo electrónico y de computador en computador. El último capítulo fue «Meka, se huele» (~2004), con su parodia del programa «Hola Andrea» de Mega, y el capítulo 3 —«Carcagua el Trauko»— quedó eternamente en tráiler: el capítulo perdido que los fans siguen pidiendo.",
+    "Hacia 2008, pichulonco.cl era solo una página en blanco con la frase <strong>«PICHULONCO iS nOt DeAd»</strong>. Y no mentía: su segunda vida llegó por YouTube, donde los fans resubieron todo desde 2007 y en 2010 el canal PichuloncoHD remasterizó los clásicos. Hoy los .swf originales están preservados en Internet Archive junto a Roberto Manfinfla y compañía, como pieza fundacional del humor de internet chileno."
   ],
   "frases": [
-    "¡Hola Andrea!",
-    "Le habla Pichulonco Tulahuena",
-    "De Tulahuén pue' señorita",
-    "¡Que alavín le den!"
+    "Meka… se huele",
+    "Que alavin le den",
+    "Pishuloncos, venga para acá majatus",
+    "¡Arranca, vienen los gringos!",
+    "Entrenamiento comenzar debes, ahora mismo",
+    "Primero me agarrai pal weo y después querí que te acepte esas cagás… ¡ándate a la csm!"
   ],
   "episodios": [
     {
-      "id": "9UxpPPPHoGM",
-      "titulo": "Salvado por un Palo",
-      "anio": 2008,
-      "descripcion": "Del canal PichuloncoHD"
+      "id": "Yjb9BNqy37g",
+      "titulo": "Introducción (HD oficial)",
+      "anio": 2001,
+      "descripcion": "La intro remasterizada por PichuloncoHD"
     },
     {
       "id": "RaLGa1xjBX8",
       "titulo": "Que alavin le den",
-      "anio": 2008,
-      "descripcion": "Del canal PichuloncoHD"
+      "anio": 2002,
+      "descripcion": "Pichulonco a la caza de Bin Laden"
+    },
+    {
+      "id": "9UxpPPPHoGM",
+      "titulo": "Salvado por un Palo",
+      "anio": 2003,
+      "descripcion": "Atajándole un penal a Ronaldo"
     },
     {
       "id": "h8vjAYqgvhw",
       "titulo": "El Imperio con Trutruka",
-      "anio": 2008,
-      "descripcion": "La marcha imperial a la chilena"
+      "anio": 2003,
+      "descripcion": "Star Wars a la chilena, con Yoda incluido"
     },
     {
       "id": "7Z02XdoNbgc",
       "titulo": "Meka, se huele",
-      "anio": 2008,
-      "descripcion": "Clásico de GrupoLocal"
+      "anio": 2004,
+      "descripcion": "La parodia de «Hola Andrea», último capítulo"
+    },
+    {
+      "id": "5UiCnl3ut6Y",
+      "titulo": "Don Raff",
+      "anio": 2004,
+      "descripcion": "La escena más citada del universo Pichulonco"
     },
     {
       "id": "aI370SDJCvU",
       "titulo": "Recordando a Pichulonco Tulahuena",
-      "anio": 2015,
-      "descripcion": "Retrospectiva del personaje"
+      "anio": 2022,
+      "descripcion": "La retrospectiva de «Yo no salgo a la calle»"
     }
   ]
 }

@@ -1,10 +1,10 @@
 # 📺 Pichulonco — Sitio tributo
 
-Sitio tributo a **Pichulonco Tulahuena**, la parodia de «Hola Andrea» creada
-por GrupoLocal (~2008), clásico del internet chileno antiguo. Videoteca con
-capítulos embebidos desde YouTube, historia del personaje y frases típicas,
-todo con estética de televisor CRT noventero (barras SMPTE, estática,
-fósforo verde).
+Sitio tributo a **Pichulonco Tulahuena**, el indio pícaro animado en Flash
+por GrupoLocal (2001–2004), pieza fundacional del humor de internet chileno.
+Videoteca con capítulos embebidos desde YouTube, historia del fenómeno y
+frases típicas, todo con estética de televisor CRT noventero (barras SMPTE,
+estática, fósforo verde).
 
 🔗 **Sitio en vivo:** https://pcornejov.github.io/virales/
 
