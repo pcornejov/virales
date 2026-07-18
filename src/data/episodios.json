@@ -1,0 +1,45 @@
+{
+  "historia": [
+    "<strong>Pichulonco Tulahuena</strong> es el huaso más famoso del internet chileno antiguo: un personaje de parodia creado por <strong>GrupoLocal</strong> alrededor de 2008, que se burlaba con cariño del programa <strong>«Hola Andrea»</strong> de Mega, ese clásico de las consultas telefónicas de la tarde.",
+    "Distribuido por pichulonco.cl y YouTube en plena era del internet por módem, Pichulonco se convirtió en material obligado de cadena de correos, foros y pendrives compartidos. Su humor campesino, absurdo y sin filtro lo transformó en patrimonio del chiste chileno en línea.",
+    "Aunque el proyecto original quedó congelado en el tiempo, sus capítulos sobreviven resubidos por fans y siguen sacando carcajadas a más de una generación que creció escuchándolo."
+  ],
+  "frases": [
+    "¡Hola Andrea!",
+    "Le habla Pichulonco Tulahuena",
+    "De Tulahuén pue' señorita",
+    "¡Que alavín le den!"
+  ],
+  "episodios": [
+    {
+      "id": "9UxpPPPHoGM",
+      "titulo": "Salvado por un Palo",
+      "anio": 2008,
+      "descripcion": "Del canal PichuloncoHD"
+    },
+    {
+      "id": "RaLGa1xjBX8",
+      "titulo": "Que alavin le den",
+      "anio": 2008,
+      "descripcion": "Del canal PichuloncoHD"
+    },
+    {
+      "id": "h8vjAYqgvhw",
+      "titulo": "El Imperio con Trutruka",
+      "anio": 2008,
+      "descripcion": "La marcha imperial a la chilena"
+    },
+    {
+      "id": "7Z02XdoNbgc",
+      "titulo": "Meka, se huele",
+      "anio": 2008,
+      "descripcion": "Clásico de GrupoLocal"
+    },
+    {
+      "id": "aI370SDJCvU",
+      "titulo": "Recordando a Pichulonco Tulahuena",
+      "anio": 2015,
+      "descripcion": "Retrospectiva del personaje"
+    }
+  ]
+}
