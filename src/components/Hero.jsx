@@ -9,13 +9,13 @@ export default function Hero({ total }) {
           <span className="hero__title-line hero__title-line--accent">DE CHILE</span>
         </h1>
         <p className="hero__subtitle">
-          El ranking definitivo de los videos que marcaron a todo un pais.
-          Del <em>Pelo Pantene</em> a los memes de hoy — {total} clasicos
-          rankeados por visitas e impacto cultural. 🇨🇱
+          El ranking definitivo de los videos más chistosos de Chile.
+          Sketches, imitaciones y chascarros que sacaron carcajadas a todo un
+          pais — {total} clasicos del humor rankeados por visitas e impacto. 🇨🇱
         </p>
         <div className="hero__badges">
-          <span className="hero__badge">📺 100% chileno</span>
-          <span className="hero__badge">🔥 Impacto real</span>
+          <span className="hero__badge">😂 100% humor</span>
+          <span className="hero__badge">📺 Puro chiste chileno</span>
           <span className="hero__badge">▶ Videos embebidos</span>
         </div>
       </div>

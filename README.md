@@ -1,9 +1,9 @@
 # 🇨🇱 Virales de Chile
 
-El ranking definitivo de los virales más famosos de Chile: videos de YouTube
-embebidos, ordenados por visitas e impacto en la cultura chilena. Del
-**Pelo Pantene** a la explosión de la música urbana, con una estética
-retro noventera/dosmilera.
+El ranking definitivo de los videos más chistosos de Chile: sketches,
+imitaciones y chascarros embebidos desde YouTube, ordenados por visitas e
+impacto. De **31 minutos** a **Las Piñericosas**, con una estética retro
+noventera/dosmilera. 100% humor, cero música.
 
 🔗 **Sitio en vivo:** https://pcornejov.github.io/virales/
 
@@ -12,9 +12,9 @@ retro noventera/dosmilera.
 - **Ranking dinámico** — score combinado de visitas normalizadas (60%) e
   impacto cultural (40%).
 - **Orden interactivo** — por ranking, visitas, impacto o año.
-- **Filtro por categoría** — Música, TV, Himno, Política, Retro.
+- **Filtro por categoría** — TV, Política, Sketch, Ícono, Imitaciones, Stand-up.
 - **Embeds livianos** — se carga la miniatura primero y el iframe de YouTube
-  solo al hacer click (rápido en móvil, sin cargar 13 videos de golpe).
+  solo al hacer click (rápido en móvil, sin cargar todos los videos de golpe).
 - **Diseño retro chileno** — mobile-first y accesible.
 
 ## 🛠 Stack
